@@ -1,7 +1,7 @@
 
 # Portfolio
 
-Personal portfolio website: https://haynessf-png.github.io/portfolio/
+Personal portfolio website: https://haynessf-png.github.io/portfolio-2/
 
 ## What I changed
 
